@@ -2,10 +2,8 @@
 
 <img src="./assets/profile-banner.webp" width="100%" alt="Kariman Muhammad — Junior Data Analyst banner"/>
 
-
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kariman-muhammad/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KarimanMuhammad)
+[![LinkedIn](./assets/linkedin.svg)](https://www.linkedin.com/in/kariman-muhammad/)
+[![GitHub](./assets/github.svg)](https://github.com/KarimanMuhammad)
 
 </div>
 
@@ -13,15 +11,7 @@
 
 ## Skills
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+<img src="./assets/skills.svg" width="100%" alt="Skills: Python, SQL Server, Power BI, Excel, Tableau, Pandas, NumPy, Matplotlib, and Scikit-learn"/>
 
 **Education:** Navigation Sciences & Space Technology
 
